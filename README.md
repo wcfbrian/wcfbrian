@@ -18,7 +18,7 @@
 <tr>
 <td valign="top" width="50%">
 <b>👋 A little about me</b><br /><br />
-AI/ML engineer with four years of experience in machine learning, research automation, and reproducible MLOps. I care about building systems that are measurable, useful, and dependable.
+AI/ML engineer with experience in machine learning, research automation, and reproducible MLOps. I care about building systems that are measurable, useful, and dependable.
 </td>
 <td valign="top" width="50%">
 <b>🛠️ What I build</b><br /><br />
