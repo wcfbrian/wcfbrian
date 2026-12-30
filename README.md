@@ -131,19 +131,6 @@ Bilingual legal citation retrieval with modular inference and fine-tuning.<br />
 </tr>
 </table>
 
-### 💼 Experience
-
-- **AI Research Engineer · LifeCode** — Predictive modeling, foundation model fine-tuning, agentic automation, and AI platform development.
-- **Developer · theOrigo** — Public-facing digital platforms and production support.
-- **Research Assistant · The Chinese University of Hong Kong** — Genomics experiments and sequencing data analysis.
-
-### 🎓 Education &amp; certification
-
-- **MSc, Information Technology (Distinction)** · Hong Kong Polytechnic University
-- **MSc, Genomics &amp; Bioinformatics** · The Chinese University of Hong Kong
-- **BSc, Biochemistry &amp; Cell Biology** · Hong Kong University of Science and Technology
-- **Microsoft Certified: Azure AI Apps and Agents Developer Associate**
-
 <div align="center">
 <br />
 <sub>Thoughtful AI, from experiment to application.</sub>
