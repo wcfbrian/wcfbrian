@@ -1,6 +1,6 @@
 <div align="center">
 
-# Wong Chi Fung, Brian
+# Brian Wong
 
 <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&amp;weight=500&amp;size=21&amp;duration=3400&amp;pause=1600&amp;widthSpeed=true&amp;color=4C8DC9&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=AI+%2F+ML+Engineer;Building+intelligent+agents+%26+RAG+systems;From+research+to+reliable+AI" alt="AI/ML engineer building intelligent agents and reliable AI systems" />
 
